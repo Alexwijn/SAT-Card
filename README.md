@@ -2,6 +2,11 @@
 
 A Lovelace card for the [Smart Autotune Thermostat](https://github.com/Alexwijn/SAT) integration. It shows the thermostat, the boiler, the rooms, the PID terms and the heating curve recommendation in one view.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/demo-dark.png">
+  <img src="docs/demo-light.png" alt="The card at two widths, with sample data" width="720">
+</picture>
+
 The card needs only the climate entity. The sensors that belong to it are found through the entity registry, so renamed entities keep working.
 
 ## Installation
