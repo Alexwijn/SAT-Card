@@ -130,11 +130,15 @@ export class SatCard extends LitElement {
     const status = view.boiler.status ?? view.action;
     const chip = html`<ha-icon .icon=${view.boiler.icon ?? "mdi:water-boiler"}></ha-icon>${status}`;
 
-    return html`
+    const title = html`
       <div class="header">
         ${this.link(view.entity, "title", html`${this.config?.name || view.name}`)}
         ${status === undefined ? nothing : this.link(view.boiler.entity ?? view.entity, "chip", chip)}
       </div>
+    `;
+
+    return html`
+      ${this.config?.header === false ? nothing : title}
       ${this.link(
         view.entity,
         "hero",

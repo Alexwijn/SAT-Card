@@ -27,5 +27,6 @@ export interface SatCardConfig {
   type: string;
   entity?: string;
   name?: string;
+  header?: boolean;
   sections?: SectionId[];
 }

@@ -37,6 +37,7 @@ export const TEXT = {
   dailyCoefficients: "Coefficient per evening",
   editorEntity: "Climate entity",
   editorName: "Name",
+  editorHeader: "Show the title and boiler status",
   editorSections: "Sections",
   sections: {
     boiler: "Boiler",

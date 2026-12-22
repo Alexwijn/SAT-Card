@@ -70,6 +70,9 @@ export const styles = css`
     align-items: flex-end;
     justify-content: space-between;
     gap: 16px;
+  }
+
+  .header + .hero {
     margin-top: 12px;
   }
 

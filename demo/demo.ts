@@ -40,7 +40,7 @@ const scenarios = [new Fixture(), blocked];
 document.querySelectorAll<HTMLElement>("sat-card").forEach((card, index) => {
   const element = card as HTMLElement & { setConfig(config: object): void; hass: unknown };
 
-  element.setConfig({ type: "custom:sat-card", entity: "climate.home" });
+  element.setConfig({ type: "custom:sat-card", entity: "climate.home", header: !location.search.includes("noheader") });
   element.hass = scenarios[index % scenarios.length].hass;
 });
 

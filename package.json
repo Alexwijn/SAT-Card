@@ -1,6 +1,6 @@
 {
   "name": "sat-card",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Lovelace card for the Smart Autotune Thermostat integration",
   "type": "module",
   "license": "GPL-3.0-only",

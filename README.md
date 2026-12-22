@@ -30,11 +30,12 @@ type: custom:sat-card
 entity: climate.home
 ```
 
-| Option     | Type   | Default            | Description                                                      |
-|------------|--------|--------------------|------------------------------------------------------------------|
-| `entity`   | string | required           | Climate entity of Smart Autotune Thermostat.                     |
-| `name`     | string | name of the entity | Title of the card.                                               |
-| `sections` | list   | all sections       | Sections to show: `boiler`, `rooms`, `pid` and `curve`.          |
+| Option     | Type    | Default            | Description                                                 |
+|------------|---------|--------------------|-------------------------------------------------------------|
+| `entity`   | string  | required           | Climate entity of Smart Autotune Thermostat.                |
+| `name`     | string  | name of the entity | Title of the card.                                          |
+| `header`   | boolean | `true`             | Show the title and the boiler status above the temperature. |
+| `sections` | list    | all sections       | Sections to show: `boiler`, `rooms`, `pid` and `curve`.     |
 
 ## Sections
 

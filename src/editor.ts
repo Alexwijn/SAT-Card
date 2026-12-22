@@ -7,12 +7,14 @@ import { SECTIONS, type HomeAssistant, type SatCardConfig } from "./types";
 const LABELS: Record<string, string> = {
   entity: TEXT.editorEntity,
   name: TEXT.editorName,
+  header: TEXT.editorHeader,
   sections: TEXT.editorSections,
 };
 
 const SCHEMA = [
   { name: "entity", required: true, selector: { entity: { filter: { domain: "climate", integration: PLATFORM } } } },
   { name: "name", selector: { text: {} } },
+  { name: "header", selector: { boolean: {} } },
   {
     name: "sections",
     selector: { select: { multiple: true, mode: "list", options: SECTIONS.map((section) => ({ value: section, label: TEXT.sections[section] })) } },
@@ -37,7 +39,7 @@ export class SatCardEditor extends LitElement {
       return nothing;
     }
 
-    const data = { sections: SECTIONS, ...this.config };
+    const data = { header: true, sections: SECTIONS, ...this.config };
     const label = (field: { name: string }) => LABELS[field.name] ?? field.name;
 
     return html`<ha-form .hass=${this.hass} .data=${data} .schema=${SCHEMA} .computeLabel=${label} @value-changed=${this.changed}></ha-form>`;
