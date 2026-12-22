@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SAT Card demo</title>
+    <style>
+      :root {
+        --primary-color: #03a9f4;
+        --primary-text-color: #212121;
+        --secondary-text-color: #727272;
+        --divider-color: rgba(0, 0, 0, 0.12);
+        --card-background-color: #ffffff;
+        --page-background: #fafafa;
+      }
+
+      :root.dark {
+        --primary-text-color: #e1e1e1;
+        --secondary-text-color: #9b9b9b;
+        --divider-color: rgba(225, 225, 225, 0.12);
+        --card-background-color: #1c1c1c;
+        --page-background: #111111;
+      }
+
+      body {
+        margin: 0;
+        padding: 24px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 24px;
+        background: var(--page-background);
+        font-family: Roboto, "Segoe UI", sans-serif;
+        font-size: 16px;
+      }
+
+
+      sat-card:nth-of-type(1) {
+        width: 480px;
+      }
+
+      sat-card:nth-of-type(2) {
+        width: 320px;
+      }
+    </style>
+  </head>
+  <body>
+    <sat-card></sat-card>
+    <sat-card></sat-card>
+    <script type="module" src="demo.js"></script>
+  </body>
+</html>

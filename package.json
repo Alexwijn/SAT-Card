@@ -1,0 +1,22 @@
+{
+  "name": "sat-card",
+  "version": "0.1.0",
+  "description": "Lovelace card for the Smart Autotune Thermostat integration",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "build": "esbuild src/sat-card.ts --bundle --format=esm --minify --target=es2021 --outfile=dist/sat-card.js",
+    "demo": "esbuild demo/demo.ts --bundle --format=esm --target=es2021 --outfile=demo/demo.js --servedir=demo --serve=5180",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lit": "^3.2.0"
+  },
+  "devDependencies": {
+    "@mdi/js": "^7.4.47",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
